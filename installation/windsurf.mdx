@@ -1,0 +1,69 @@
+---
+title: Windsurf Installation
+description: 'Install SkillBoss in Codeium Windsurf'
+---
+
+## Installation Steps
+
+<Steps>
+  <Step title="Download Skills Pack">
+    Get your personalized skills pack from [skillboss.co/console](https://skillboss.co/console)
+  </Step>
+
+  <Step title="Import to Windsurf">
+    1. Open Windsurf
+    2. Press `Cmd+Shift+P` (Mac) or `Ctrl+Shift+P` (Windows/Linux)
+    3. Type **"Import Skills"**
+    4. Select `skillboss.zip`
+    5. Confirm installation
+  </Step>
+
+  <Step title="Verify">
+    Test in the Windsurf chat:
+    ```
+    Show me SkillBoss capabilities
+    ```
+  </Step>
+</Steps>
+
+## Using SkillBoss with Windsurf
+
+### Example Commands
+
+```
+Generate a logo for "QuickTask" app
+```
+
+```
+Create and deploy a landing page for my SaaS product
+```
+
+```
+Convert this document to an audio podcast
+```
+
+## Configuration File
+
+Location: `~/.windsurf/extensions/skillboss/config.json`
+
+```json
+{
+  "apiKey": "your-skillboss-key",
+  "baseUrl": "https://api.heybossai.com/v1",
+  "timeout": 30000
+}
+```
+
+## Troubleshooting
+
+<Accordion title="Extension Not Loading">
+  - Check Windsurf version (requires v1.2+)
+  - Manually extract ZIP to `~/.windsurf/extensions/skillboss/`
+  - Reload Windsurf window
+</Accordion>
+
+## Next Steps
+
+<Card title="Try a Tutorial" icon="graduation-cap" href="/tutorials/create-logo">
+  Create your first logo with SkillBoss
+</Card>

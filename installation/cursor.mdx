@@ -1,0 +1,80 @@
+---
+title: Cursor Installation
+description: 'Install SkillBoss in Cursor'
+---
+
+## Installation Steps
+
+<Steps>
+  <Step title="Download Skills Pack">
+    1. Login to [skillboss.co](https://skillboss.co/console)
+    2. Click **Download Skills Pack**
+    3. Save `skillboss.zip`
+  </Step>
+
+  <Step title="Import to Cursor">
+    1. Open Cursor Settings (`Cmd+,` on Mac, `Ctrl+,` on Windows/Linux)
+    2. Navigate to **Features** → **Cursor Tab**
+    3. Click **Import Skills**
+    4. Select your `skillboss.zip` file
+    5. Click **Install**
+  </Step>
+
+  <Step title="Verify Installation">
+    Open Cursor chat and type:
+    ```
+    List all available SkillBoss models
+    ```
+  </Step>
+</Steps>
+
+## Using SkillBoss with Cursor
+
+### Example: Generate an Image
+```
+@skillboss create a hero image for a productivity app
+```
+
+### Example: Deploy a Website
+```
+@skillboss deploy this HTML file to a live website
+```
+
+## Configuration
+
+Edit `.cursor/skillboss.config.json` to customize:
+
+```json
+{
+  "apiKey": "your-key-here",
+  "defaultModel": "claude-4-5-sonnet",
+  "autoSave": true
+}
+```
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="Skills Not Loading">
+    - Restart Cursor after installation
+    - Check Developer Console (`Cmd+Shift+I`) for errors
+    - Verify `skillboss.zip` is not corrupted (should be ~5MB)
+  </Accordion>
+
+  <Accordion title="API Calls Failing">
+    - Check your credit balance in the [Console](https://skillboss.co/console)
+    - Verify API key in `.cursor/skillboss.config.json`
+    - See [Troubleshooting Guide](/guides/troubleshooting)
+  </Accordion>
+</AccordionGroup>
+
+## Next Steps
+
+<CardGroup cols={2}>
+  <Card title="First API Call" icon="code" href="/guides/first-api-call">
+    Test your installation
+  </Card>
+  <Card title="Workflows" icon="diagram-project" href="/concepts/workflows">
+    Explore pre-built workflows
+  </Card>
+</CardGroup>

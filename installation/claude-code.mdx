@@ -1,0 +1,79 @@
+---
+title: Claude Code Installation
+description: 'Install SkillBoss in Claude Code'
+---
+
+## Installation Steps
+
+<Steps>
+  <Step title="Download Skills Pack">
+    1. Login to [skillboss.co](https://skillboss.co/console)
+    2. Click **Download Skills Pack**
+    3. Save `skillboss.zip` to your computer
+  </Step>
+
+  <Step title="Import to Claude Code">
+    1. Open Claude Code terminal or chat
+    2. Drag and drop `skillboss.zip` into the chat window
+    3. Claude will automatically detect and install the skills
+
+    Alternatively, use the command:
+    ```bash
+    claude install skillboss.zip
+    ```
+  </Step>
+
+  <Step title="Verify Installation">
+    Ask Claude:
+    ```
+    What SkillBoss capabilities do you have?
+    ```
+
+    You should see a list of available models and workflows.
+  </Step>
+</Steps>
+
+## Using SkillBoss with Claude Code
+
+Once installed, you can ask Claude to:
+
+### Generate Images
+```
+Create a modern logo for my app "DataFlow"
+```
+
+### Deploy Websites
+```
+Build and deploy a landing page with:
+- Hero section
+- Features grid
+- Pricing table
+- CTA buttons
+```
+
+### Send Emails
+```
+Send a welcome email to john@example.com with our onboarding checklist
+```
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="Installation Failed">
+    - Make sure you're using Claude Code v1.5 or later
+    - Try manually extracting the ZIP and placing files in `~/.claude/skills/`
+    - Restart Claude Code after installation
+  </Accordion>
+
+  <Accordion title="Skills Not Showing">
+    - Check that `SKILL.md` exists in your skills directory
+    - Verify your API key is present in the file
+    - Run `claude skills list` to see installed skills
+  </Accordion>
+</AccordionGroup>
+
+## Next Steps
+
+<Card title="Make Your First API Call" icon="code" href="/guides/first-api-call">
+  Learn how to use SkillBoss APIs
+</Card>

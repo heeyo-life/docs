@@ -1,0 +1,86 @@
+---
+title: Other Platforms
+description: 'Install SkillBoss on GitHub Copilot, Kiro, Qoder, and more'
+---
+
+## Supported Platforms
+
+SkillBoss works with any AI coding tool that supports custom tools or MCP servers.
+
+<CardGroup cols={3}>
+  <Card title="GitHub Copilot" icon="github" />
+  <Card title="Kiro" icon="robot" />
+  <Card title="Qoder" icon="code" />
+  <Card title="Roo Code" icon="kangaroo" />
+  <Card title="Trae" icon="terminal" />
+  <Card title="Antigravity" icon="rocket" />
+  <Card title="Codex CLI" icon="command-line" />
+  <Card title="Gemini CLI" icon="gem" />
+  <Card title="Claude Cowork" icon="users" />
+</CardGroup>
+
+## Generic Installation
+
+For platforms not listed, follow this general approach:
+
+<Steps>
+  <Step title="Download">
+    Get `skillboss.zip` from [console](https://skillboss.co/console)
+  </Step>
+
+  <Step title="Extract">
+    Unzip to your platform's extensions/plugins directory
+  </Step>
+
+  <Step title="Configure">
+    Add your API key to the platform's configuration file
+  </Step>
+
+  <Step title="Verify">
+    Test with a simple API call
+  </Step>
+</Steps>
+
+## MCP Server Support
+
+SkillBoss provides an MCP (Model Context Protocol) server for compatible tools:
+
+```bash
+npm install -g @skillboss/mcp-server
+skillboss-mcp-server --api-key YOUR_KEY
+```
+
+### Configuration
+
+Add to your MCP config file:
+
+```json
+{
+  "mcpServers": {
+    "skillboss": {
+      "command": "skillboss-mcp-server",
+      "args": ["--api-key", "YOUR_SKILLBOSS_KEY"]
+    }
+  }
+}
+```
+
+## Direct API Usage
+
+You can also use SkillBoss directly via REST API without installing a skills pack:
+
+```bash
+curl -X POST "https://api.heybossai.com/v1/chat/completions" \
+  -H "Authorization: Bearer YOUR_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "claude-4-5-sonnet",
+    "messages": [{"role": "user", "content": "Hello"}]
+  }'
+```
+
+See [API Reference](/api-reference/introduction) for complete documentation.
+
+## Need Help?
+
+Platform not listed? Open an issue on [GitHub](https://github.com/heeyo-life/skillboss-skills/issues) and we'll add installation instructions.
