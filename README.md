@@ -53,3 +53,7 @@ Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/sett
 
 ### Resources
 - [Mintlify documentation](https://mintlify.com/docs)
+
+## Test Update
+
+This is a test update to demonstrate the git workflow.
