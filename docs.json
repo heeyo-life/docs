@@ -117,6 +117,19 @@
             ]
           }
         ]
+      },
+      {
+        "tab": "Blog",
+        "groups": [
+          {
+            "group": "Articles",
+            "pages": [
+              "blog/what-is-skillboss",
+              "blog/5-things-build-with-skillboss",
+              "blog/skillboss-vs-diy"
+            ]
+          }
+        ]
       }
     ],
     "global": {
